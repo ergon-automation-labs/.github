@@ -1,6 +1,7 @@
-# Ergon Automation Labs
+Ergon Automation Labs
+=====================
 
-> *Attention is finite. Information shouldn't have to be.*
+## Your Attention is Finite. Treat It Like a Scarce Resource.
 
 Ergon is the research and development lab for the **Agent-Operable Standard**. We build the architectural reliability layer that transforms "Black Box" repositories into verifiable, autonomous assets.
 
@@ -17,6 +18,23 @@ Ergon defines the standard for closing this gap through three pillars:
 1. **Semantic Navigation (The Map)**: Moving from text search to graph navigation. Repos provide a semantic map of relationships so agents don't have to guess.
 2. **Proof-of-Validation (The Gate)**: Moving from trusting the model to verifying the artifact. Every change is gated by a physical proof-token (test/lint/trace).
 3. **Operational Contracts (The Surface)**: Moving from manual procedures to stable execution surfaces. Operations are exposed as idempotent, contracted targets.
+
+---
+
+## See the Standard in Action: The Starter Kit
+
+You can experience the Agent-Operable Standard today through our open-source distributions.
+
+### Try It (60 seconds)
+```bash
+curl -fsSL https://raw.githubusercontent.com/ergon-automation-labs/ergon-starter/main/install.sh | bash
+```
+You'll get a local, self-contained instance of the Bot Army core:
+- **12 core agents** (GTD, Para, Skills, Dispatcher, Synapse, Bridge, LLM, Job Scheduler, MCP, General, Graphify Cache, Elixir Tools)
+- **PostgreSQL + NATS** (self-contained, local)
+- **Web UI + CLI** (explore the system's priorities)
+
+**Full docs:** [ergon-starter](https://github.com/ergon-automation-labs/ergon-starter) — Multi-pack Docker orchestrator with customization options.
 
 ---
 

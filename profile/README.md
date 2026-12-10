@@ -2,23 +2,21 @@
 
 > *Attention is finite. Information shouldn't have to be.*
 
-Ergon is a personal automation platform built around one idea: humans have finite attention, and the systems around them should respect that.
+Ergon is the research and development lab for the **Agent-Operable Standard**. We build the architectural reliability layer that transforms "Black Box" repositories into verifiable, autonomous assets.
 
-The flagship project is **Bot Army** — a 55+ repo distributed operating system that routes information to the right surface at the right moment, built on Elixir/BEAM, NATS, SaltStack, and a schema-first design philosophy.
+The flagship project is **Bot Army** — a 85+ repo distributed operating system used as a provenance lab to test and refine the standards for production-grade agentic fleets.
 
 ---
 
-## The Core Philosophy
+## The Agent-Operable Standard
 
-Most notification and automation systems treat all information as equally urgent. They interrupt constantly, bury signal in noise, and optimize for delivery over usefulness.
+Most AI integration today relies on "The Firehose"—dumping context into a prompt and hoping for the best. This creates a **Reliability Gap**: the distance between a working demo and a production system.
 
-Bot Army is built on a different premise:
+Ergon defines the standard for closing this gap through three pillars:
 
-**Push surfaces** (Apple Watch, AR glasses) are for interrupts that have earned the interruption — P0 signals, time-critical nudges, things that genuinely cannot wait.
-
-**Pull surfaces** (LiveView dashboard, terminal TUI) are for information you go to when you're ready — GTD queues, SRE status, learning progress, chore tracking.
-
-The surface is a design decision, not an accident.
+1. **Semantic Navigation (The Map)**: Moving from text search to graph navigation. Repos provide a semantic map of relationships so agents don't have to guess.
+2. **Proof-of-Validation (The Gate)**: Moving from trusting the model to verifying the artifact. Every change is gated by a physical proof-token (test/lint/trace).
+3. **Operational Contracts (The Surface)**: Moving from manual procedures to stable execution surfaces. Operations are exposed as idempotent, contracted targets.
 
 ---
 
@@ -26,17 +24,17 @@ The surface is a design decision, not an accident.
 
 ```
                     ┌─────────────────────────────┐
-                    │         Salt Master          │
-                    │   (config, grains, targeting) │
+                    │       The Reliability Loop   │
+                    │ (Wrong Turn $\rightarrow$ Insight $\rightarrow$ Hardening) │
                     └────────────┬────────────────┘
                                  │
                     ┌────────────▼────────────────┐
-                    │           Jenkins            │
-                    │     (CI/CD, deployments)     │
+                    │      Agent-Operable Repo      │
+                    │ (Semantic Map $\cdot$ Proof Gate $\cdot$ Contract) │
                     └────────────┬────────────────┘
                                  │
                     ┌────────────▼────────────────┐
-                    │            NATS              │
+                    │           NATS              │
                     │   (fan-out, event delivery)  │
                     └──┬──────────────────────┬───┘
                        │                      │
@@ -47,7 +45,7 @@ The surface is a design decision, not an accident.
           └────────────────┘        └────────────────────┘
 ```
 
-**All service boundaries are JSON Schema contracts.** Schemas define the interface between bots and surfaces — and between humans and machines.
+**The Goal**: An autonomous operator that doesn't just "write code," but verifies its own correctness and deploys via stable contracts.
 
 ---
 
@@ -82,44 +80,33 @@ The surface is a design decision, not an accident.
 
 ---
 
-## Build Status
-
-The full Salt → Jenkins → NATS → TUI chain is live. GTD Bot is deployed as the first complete payload through the stack. LiveView surfaces are active for several bots. Terrain admin layer is wired to the Learning Dungeon engine.
-
----
-
-## Learning Dungeon
-
-A gamified knowledge engine built into Bot Army via the Terrain admin layer. Concept: a deck-builder where knowledge cards degrade if ignored and rebel, boss encounters require deploying your deck, and AI contestants provide atmosphere and can answer incorrectly as a teaching mechanic.
-
-Current exploration: real estate vertical as a validation path, with compliance training (HIPAA, OSHA) as a potential B2B platform play.
-
----
-
 ## Available Resources
 
-**Public Distributions:**
-- **[portable_job_applications](https://github.com/ergon-automation-labs/portable_job_applications)** — Self-hosted job search stack with resume matching, recruiter triage, and recommendation scoring. Docker Compose, zero cloud dependency.
-- **[portable_job_applications_tui](https://github.com/ergon-automation-labs/portable_job_applications_tui)** — Terminal UI for the job search system (TUI for GTD-style job tracking)
-- **[portable_llm_proxy](https://github.com/ergon-automation-labs/portable_llm_proxy)** — NATS-native LLM router for multi-provider request distribution
+**The Standards**:
+- **The Agent-Operable Standard**: Our framework for eliminating the "Black Box" liability in AI repos.
 
-**Monitoring & Transparency:**
-- **[public_view](https://github.com/ergon-automation-labs/public_view)** — Real-time build and deployment metrics. See what's being worked on, what shipped, and system health status.
+**Public Distributions**:
+- **[portable_job_applications](https://github.com/ergon-automation-labs/portable_job_applications)** — Self-hosted job search stack with resume matching and recruiter triage.
+- **[portable_job_applications_tui](https://github.com/ergon-automation-labs/portable_job_applications_tui)** — Terminal UI for the job search system.
+- **[portable_llm_proxy](https://github.com/ergon-automation-labs/portable_llm_proxy)** — NATS-native LLM router for multi-provider request distribution.
 
-**Following the Build:**
-- [YouTube (@AbbyMalson3)](https://www.youtube.com/@AbbyMalson3) — Deep dives on design decisions and live building sessions
+**Monitoring & Transparency**:
+- **[public_view](https://github.com/ergon-automation-labs/public_view)** — Real-time build and deployment metrics.
+
+**Following the Build**:
+- [YouTube (@AbbyMalson3)](https://www.youtube.com/@AbbyMalson3) — Deep dives on design decisions and live building sessions.
 
 ---
 
 ## About the Builder
 
-Ergon is maintained by **[Abby](https://github.com/the-great-abby)** — a platform and infrastructure engineer with 25 years of systems experience, based in Denver, CO.
+Ergon is maintained by **[Abby](https://github.com/the-great-abby)** — an Agentic Systems Architect based in Denver, CO.
 
-The project started as a personal operating system to compensate for ADHD-shaped attention patterns. It turned into something worth sharing.
+The project started as a personal operating system to compensate for ADHD-shaped attention patterns. It turned into a blueprint for production-grade AI autonomy.
 
 → [Personal GitHub](https://github.com/the-great-abby)
 → [LinkedIn](https://www.linkedin.com/in/abbymalson/)
 
 ---
 
-<sub>Ergon Automation Labs · Denver, CO · Last updated March 2026</sub>
+<sub>Ergon Automation Labs · Denver, CO · Last updated December 2026</sub>
